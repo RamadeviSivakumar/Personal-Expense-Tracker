@@ -1,0 +1,65 @@
+
+/* LIGHT THEME */
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  --bg-primary: #f5f7fb;
+  --bg-secondary: #ffffff;
+  --bg-card: #ffffff;
+  --bg-hover: #eef2f8;
+
+  --primary: #3b82f6;
+  --primary-hover: #2563eb;
+
+  --success: #16a34a;
+  --danger: #dc2626;
+  --warning: #d97706;
+
+  --text-primary: #1e293b;
+  --text-secondary: #64748b;
+  --text-muted: #94a3b8;
+
+  --border: #e2e8f0;
+  --shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+
+  /* Category colours used by every chart */
+  --chart-1: #2563eb; --chart-2: #d97706; --chart-3: #db2777; --chart-4: #7c3aed;
+  --chart-5: #ca8a04; --chart-6: #dc2626; --chart-7: #0d9488; --chart-8: #ea580c;
+  --chart-9: #16a34a; --chart-10: #0891b2; --chart-11: #64748b;
+}
+
+/* DARK THEME */
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg-primary: #0b1426;
+  --bg-secondary: #101c32;
+  --bg-card: #1b2940;
+  --bg-hover: #24344d;
+
+  --primary: #3b82f6;
+  --primary-hover: #60a5fa;
+
+  --success: #34d399;
+  --danger: #ff646b;
+  --warning: #fbbf24;
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+
+  --border: #293950;
+  --shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+
+  --chart-1: #60a5fa; --chart-2: #fbbf24; --chart-3: #f472b6; --chart-4: #a78bfa;
+  --chart-5: #facc15; --chart-6: #fb7185; --chart-7: #2dd4bf; --chart-8: #fb923c;
+  --chart-9: #4ade80; --chart-10: #22d3ee; --chart-11: #94a3b8;
+}
+
+/* COMMON DESIGN VALUES */
+:root {
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+}
