@@ -1,14 +1,25 @@
+
+import { useState } from "react";
 import { Outlet } from "react-router-dom";
 import Sidebar from "./Sidebar";
 import Header from "./Header";
 
-// Sidebar + header shell shared by every signed-in page.
 export default function AppLayout() {
+  const [sidebarOpen, setSidebarOpen] = useState(false);
+
+  const closeSidebar = () => setSidebarOpen(false);
+
   return (
     <div className="app-layout">
-      <Sidebar />
+      <Sidebar
+        isOpen={sidebarOpen}
+        onClose={closeSidebar}
+      />
+
       <main className="main-content">
-        <Header />
+        <Header
+          onMenuClick={() => setSidebarOpen(true)}
+        />
         <Outlet />
       </main>
     </div>

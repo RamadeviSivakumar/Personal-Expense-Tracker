@@ -1,0 +1,29 @@
+
+.floating-install-button {
+  position: relative;
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 9px;
+
+  background: linear-gradient(135deg, #a78bfa, #6d28d9);
+  color: #ffffff;
+
+  box-shadow: 0 3px 10px rgba(109, 40, 217, 0.25);
+
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.floating-install-button:hover {
+  transform: scale(1.08);
+}
+
+.floating-install-button:active {
+  transform: scale(0.95);
+}

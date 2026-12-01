@@ -1,3 +1,4 @@
+
 import { BrowserRouter, Navigate, Outlet, Route, Routes } from "react-router-dom";
 
 import { AuthProvider, useAuth } from "./context/AuthContext";
@@ -18,10 +19,10 @@ import DailyBudget from "./pages/DailyBudget";
 import Reports from "./pages/Reports";
 import Settings from "./pages/Settings";
 
-// Loads the signed-in user's financial data. The `key` re-mounts it when the
-// user changes, so one user can never see another user's data.
+// Loads the signed-in user's financial data.
 function Workspace() {
   const { user } = useAuth();
+
   return (
     <FinanceProvider key={user.id}>
       <Outlet />
@@ -35,6 +36,9 @@ export default function App() {
       <ThemeProvider>
         <ToastProvider>
           <AuthProvider>
+
+          
+
             <Routes>
               {/* Public routes */}
               <Route path="/login" element={<Login />} />
@@ -57,9 +61,16 @@ export default function App() {
               </Route>
 
               {/* Default and unknown routes */}
-              <Route path="/" element={<Navigate to="/dashboard" replace />} />
-              <Route path="*" element={<Navigate to="/dashboard" replace />} />
+              <Route
+                path="/"
+                element={<Navigate to="/dashboard" replace />}
+              />
+              <Route
+                path="*"
+                element={<Navigate to="/dashboard" replace />}
+              />
             </Routes>
+
           </AuthProvider>
         </ToastProvider>
       </ThemeProvider>
